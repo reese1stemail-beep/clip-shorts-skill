@@ -1,0 +1,3 @@
+.venv/
+.platform.json
+__pycache__/
